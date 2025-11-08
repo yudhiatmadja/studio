@@ -23,12 +23,20 @@ const nextConfig: NextConfig = {
         pathname: '/**',
       },
       {
-        protocol: 'https',
+        protocol: 'https'
+        ,
         hostname: 'picsum.photos',
         port: '',
         pathname: '/**',
       },
     ],
+  },
+  devIndicators: {
+    buildActivity: false,
+  },
+  experimental: {
+    // This is required to allow the Next.js dev server to work in this environment.
+    allowedDevOrigins: ["*.cloudworkstations.dev"],
   },
 };
 
